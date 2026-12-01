@@ -24,15 +24,15 @@
 Grundregel: `.dfm` und `.cbproj` lassen sich schlecht mergen. **Am Formular arbeitet
 immer nur eine Person gleichzeitig.** Wer das Formular gerade „besitzt“, steht hier.
 
-| Aufgabe | Verantwortlich | Status |
-|---------|----------------|--------|
-| Repository und Dokumentation | Vova | erledigt |
-| Formular und Ereignishandler | Vova | erledigt |
-| Unit `Muster` (Dreiecke) | Vova | erledigt, mit `g++` geprüft |
-| Bild für `imgBild` in der IDE laden | Vova / Alex | offen |
-| Test in C++Builder (T01–T11), Screenshots | Vova / Alex | offen |
-| Offene Punkte F04, F05, F08 mit der Lehrkraft klären | Vova / Alex | offen |
-| Fazit | Vova / Alex | offen |
+| Aufgabe | Verantwortlich | Branch | Status |
+|---------|----------------|--------|--------|
+| Repository und Dokumentation | Vova | `main` | erledigt |
+| Formular und Ereignishandler | Vova | `main` | erledigt |
+| Unit `Muster` (Dreiecke) | Vova | `main` | erledigt, mit `g++` geprüft |
+| Bild für `imgBild` in der IDE laden | Vova / Alex | `main` | offen |
+| Test in C++Builder (T01–T11), Screenshots | Vova / Alex | `main` | offen |
+| Offene Punkte F04, F05, F08 mit der Lehrkraft klären | Vova / Alex | `main` | offen |
+| Fazit | Vova / Alex | `main` | offen |
 
 **Formular wird aktuell bearbeitet von:** niemand
 

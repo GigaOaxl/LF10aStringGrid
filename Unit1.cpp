@@ -47,31 +47,37 @@ void TfrmHaupt::zeigePosition(int spalte, int zeile)
 	lblZeile->Caption = "Zeile: " + IntToStr(zeile);
 }
 //---------------------------------------------------------------------------
+// Füllt alle Zellen (jede Zeile 8 7 6 5 4 3 2 1)
 void __fastcall TfrmHaupt::btnVollClick(TObject *Sender)
 {
 	fuelleTabelle(muVoll);
 }
 //---------------------------------------------------------------------------
+// Leert alle Zellen der Tabelle
 void __fastcall TfrmHaupt::btnLeerClick(TObject *Sender)
 {
 	fuelleTabelle(muLeer);
 }
 //---------------------------------------------------------------------------
+// Füllt das Dreieck mit der "1" links oben
 void __fastcall TfrmHaupt::btnLinksObenClick(TObject *Sender)
 {
 	fuelleTabelle(muLinksOben);
 }
 //---------------------------------------------------------------------------
+// Füllt das Dreieck mit der "1" rechts oben
 void __fastcall TfrmHaupt::btnRechtsObenClick(TObject *Sender)
 {
 	fuelleTabelle(muRechtsOben);
 }
 //---------------------------------------------------------------------------
+// Füllt das Dreieck mit der "1" links unten
 void __fastcall TfrmHaupt::btnLinksUntenClick(TObject *Sender)
 {
 	fuelleTabelle(muLinksUnten);
 }
 //---------------------------------------------------------------------------
+// Füllt das Dreieck mit der "1" rechts unten (wie auf dem Foto)
 void __fastcall TfrmHaupt::btnRechtsUntenClick(TObject *Sender)
 {
 	fuelleTabelle(muRechtsUnten);

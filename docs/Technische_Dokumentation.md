@@ -30,6 +30,13 @@ Die `.exe` wird statisch gelinkt (`UsePackages = false`, `DynamicRTL = false`) u
 auch auf Rechnern ohne C++Builder. `vclimg.lib` ist eingebunden, damit `TImage` auch PNG- und
 JPEG-Bilder anzeigen kann.
 
+| Datei | Zweck |
+|-------|-------|
+| `.cbproj` | Projekteinstellungen, Liste der Units, Build-Konfigurationen |
+| `.dfm` | Textbeschreibung des Formulars (Komponenten, Eigenschaften, Ereigniszuweisungen) |
+| `.h` | Klassendeklaration des Formulars (Komponenten als `__published`-Member, Handler) bzw. Deklarationen der Unit `Muster` |
+| `.cpp` | Implementierung der Ereignishandler bzw. der Berechnung |
+
 ## 3. Units und Klassen
 
 ### 3.1 Hauptformular `TfrmHaupt` (`Unit1`)
@@ -71,20 +78,23 @@ Linux mit `g++` und einem kleinen Testprogramm, das alle sechs Muster ausgibt.
 
 ## 4. Komponenten
 
-| Name | Typ | Wichtige Eigenschaften | Zweck |
-|------|-----|------------------------|-------|
-| `frmHaupt` | `TForm` | `Caption = "StringGrid"`, `Position = poScreenCenter` | Hauptfenster |
-| `sgrTabelle` | `TStringGrid` | `ColCount = 9`, `RowCount = 9`, `FixedCols = 1`, `FixedRows = 1`, `DefaultColWidth = 72` | Tabelle 8 × 8 |
-| `imgBild` | `TImage` | `Stretch = True`, `Proportional = True`, `Picture` = **noch leer** | Bild oben rechts |
-| `btnVoll` | `TButton` | `Caption = "Voll"` | alle Zellen füllen |
-| `btnLeer` | `TButton` | `Caption = "Leer"` | alle Zellen leeren |
-| `btnLinksOben` | `TButton` | `Caption = "Links Oben"` | Dreieck, „1“ links oben |
-| `btnRechtsOben` | `TButton` | `Caption = "Rechts Oben"` | Dreieck, „1“ rechts oben |
-| `btnLinksUnten` | `TButton` | `Caption = "Links Unten"` | Dreieck, „1“ links unten |
-| `btnRechtsUnten` | `TButton` | `Caption = "Rechts Unten"` | Dreieck, „1“ rechts unten |
-| `lblSpalte` | `TLabel` | `Caption = "Spalte: 1"` | Spalte der gewählten Zelle |
-| `lblZeile` | `TLabel` | `Caption = "Zeile: 1"` | Zeile der gewählten Zelle |
-| `btnSchliessen` | `TBitBtn` | `Kind = bkClose`, `Caption = "&Schließen"` | Programm beenden |
+Namenskonvention: englisches Typ-Präfix + deutscher Name. In der Spalte „Demo“ steht der
+vermutete Name aus der Vorführung (Standardname der IDE, siehe Pflichtenheft).
+
+| Name | Typ | Demo | Wichtige Eigenschaften | Zweck |
+|------|-----|------|------------------------|-------|
+| `frmHaupt` | `TForm` | `Form1` | `Caption = "StringGrid"`, `Position = poScreenCenter` | Hauptfenster |
+| `sgrTabelle` | `TStringGrid` | `StringGrid1` | `ColCount = 9`, `RowCount = 9`, `FixedCols = 1`, `FixedRows = 1`, `DefaultColWidth = 72` | Tabelle 8 × 8 |
+| `imgBild` | `TImage` | `Image1` | `Stretch = True`, `Proportional = True`, `Picture` = **noch leer** | Bild oben rechts |
+| `btnVoll` | `TButton` | `Button1` | `Caption = "Voll"` | alle Zellen füllen |
+| `btnLeer` | `TButton` | `Button2` | `Caption = "Leer"` | alle Zellen leeren |
+| `btnLinksOben` | `TButton` | `Button3` | `Caption = "Links Oben"` | Dreieck, „1“ links oben |
+| `btnRechtsOben` | `TButton` | `Button4` | `Caption = "Rechts Oben"` | Dreieck, „1“ rechts oben |
+| `btnLinksUnten` | `TButton` | `Button5` | `Caption = "Links Unten"` | Dreieck, „1“ links unten |
+| `btnRechtsUnten` | `TButton` | `Button6` | `Caption = "Rechts Unten"` | Dreieck, „1“ rechts unten |
+| `lblSpalte` | `TLabel` | `Label1` | `Caption = "Spalte: 1"` | Spalte der gewählten Zelle |
+| `lblZeile` | `TLabel` | `Label2` | `Caption = "Zeile: 1"` | Zeile der gewählten Zelle |
+| `btnSchliessen` | `TBitBtn` | `BitBtn1` | `Kind = bkClose`, `Caption = "&Schließen"` | Programm beenden |
 
 ## 5. Ereignisse
 
@@ -105,22 +115,23 @@ Es gibt keine Eingaben durch den Benutzer, daher keine Umwandlungsfehler. Die Sc
 laufen nur über die Zellen 1–8, feste Zellen und Indizes außerhalb der Tabelle werden nicht
 angesprochen. Unerwartete Ausnahmen fängt `Project1.cpp` ab und zeigt sie mit
 `Application->ShowException` an.
+*(Ergänzen, falls weitere Prüfungen hinzukommen.)*
 
 ## 7. Tests
 
-| Nr. | Testfall | Erwartetes Ergebnis | Ergebnis |
-|-----|----------|---------------------|----------|
-| T01 | Programmstart | Fenster „StringGrid“, Tabelle leer, unten „Spalte: 1“ / „Zeile: 1“ | |
-| T02 | Klick „Rechts Unten“ | Dreieck wie auf dem Foto, letzte Zeile 8 7 6 5 4 3 2 1 | |
-| T03 | Klick „Links Unten“ | letzte Zeile 1 2 3 4 5 6 7 8, erste Zeile nur rechts eine 8 | |
-| T04 | Klick „Rechts Oben“ | erste Zeile 8 7 6 5 4 3 2 1, letzte Zeile nur links eine 8 | |
-| T05 | Klick „Links Oben“ | erste Zeile 1 2 3 4 5 6 7 8, letzte Zeile nur rechts eine 8 | |
-| T06 | Klick „Voll“ | alle Zeilen 8 7 6 5 4 3 2 1 | |
-| T07 | Klick „Leer“ | alle Zellen leer | |
-| T08 | Muster wechseln (z. B. „Voll“, dann „Links Oben“) | keine Reste des alten Musters | |
-| T09 | Zelle Spalte 5 / Zeile 3 anklicken | unten „Spalte: 5“, „Zeile: 3“ | |
-| T10 | Mit Pfeiltasten bewegen | Anzeige folgt der Auswahl | |
-| T11 | Klick „Schließen“ | Programm wird beendet | |
+| Nr. | Testfall | Eingabe | Erwartetes Ergebnis | Ergebnis |
+|-----|----------|---------|---------------------|----------|
+| T01 | Programmstart | – | Fenster „StringGrid“, Tabelle leer, unten „Spalte: 1“ / „Zeile: 1“ | |
+| T02 | Dreieck rechts unten | Klick „Rechts Unten“ | Dreieck wie auf dem Foto, letzte Zeile 8 7 6 5 4 3 2 1 | |
+| T03 | Dreieck links unten | Klick „Links Unten“ | letzte Zeile 1 2 3 4 5 6 7 8, erste Zeile nur rechts eine 8 | |
+| T04 | Dreieck rechts oben | Klick „Rechts Oben“ | erste Zeile 8 7 6 5 4 3 2 1, letzte Zeile nur links eine 8 | |
+| T05 | Dreieck links oben | Klick „Links Oben“ | erste Zeile 1 2 3 4 5 6 7 8, letzte Zeile nur rechts eine 8 | |
+| T06 | Alle Felder füllen | Klick „Voll“ | alle Zeilen 8 7 6 5 4 3 2 1 | |
+| T07 | Alle Felder leeren | Klick „Leer“ | alle Zellen leer | |
+| T08 | Muster wechseln | Klick „Voll“, dann „Links Oben“ | keine Reste des alten Musters | |
+| T09 | Zelle anklicken | Klick auf Spalte 5 / Zeile 3 | unten „Spalte: 5“, „Zeile: 3“ | |
+| T10 | Mit Tastatur bewegen | Pfeiltasten | Anzeige folgt der Auswahl | |
+| T11 | Programm beenden | Klick „Schließen“ | Programm wird beendet | |
 
 T02–T07 sind für die Unit `Muster` bereits mit `g++` geprüft (01.12.2026); in der IDE steht
 der Test noch aus.
