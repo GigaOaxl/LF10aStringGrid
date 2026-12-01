@@ -47,7 +47,7 @@ void TfrmHaupt::zeigePosition(int spalte, int zeile)
 	lblZeile->Caption = "Zeile: " + IntToStr(zeile);
 }
 //---------------------------------------------------------------------------
-// Füllt alle Zellen (jede Zeile 8 7 6 5 4 3 2 1)
+// Schreibt in jede Zelle eine 1
 void __fastcall TfrmHaupt::btnVollClick(TObject *Sender)
 {
 	fuelleTabelle(muVoll);

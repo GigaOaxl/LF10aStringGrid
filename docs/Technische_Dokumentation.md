@@ -71,7 +71,7 @@ Wert `groesse + 1 - spalte`. Für die anderen Ecken wird vorher gespiegelt:
 | Links Oben | ja | ja | links oben |
 
 Spiegeln heißt: `spalte = groesse + 1 - spalte` bzw. `zeile = groesse + 1 - zeile`.
-„Voll“ liefert immer `groesse + 1 - spalte`, „Leer“ immer `0`.
+„Voll“ liefert immer `1`, „Leer“ immer `0`.
 
 Die Unit braucht keine VCL und lässt sich deshalb auch ohne C++Builder testen, z. B. unter
 Linux mit `g++` und einem kleinen Testprogramm, das alle sechs Muster ausgibt.
@@ -86,7 +86,7 @@ vermutete Name aus der Vorführung (Standardname der IDE, siehe Pflichtenheft).
 | `frmHaupt` | `TForm` | `Form1` | `Caption = "StringGrid"`, `Position = poScreenCenter` | Hauptfenster |
 | `sgrTabelle` | `TStringGrid` | `StringGrid1` | `ColCount = 9`, `RowCount = 9`, `FixedCols = 1`, `FixedRows = 1`, `DefaultColWidth = 72` | Tabelle 8 × 8 |
 | `imgBild` | `TImage` | `Image1` | `Stretch = True`, `Proportional = True`, `Picture` = **noch leer** | Bild oben rechts |
-| `btnVoll` | `TButton` | `Button1` | `Caption = "Voll"` | alle Zellen füllen |
+| `btnVoll` | `TButton` | `Button1` | `Caption = "Voll"` | in jede Zelle eine 1 |
 | `btnLeer` | `TButton` | `Button2` | `Caption = "Leer"` | alle Zellen leeren |
 | `btnLinksOben` | `TButton` | `Button3` | `Caption = "Links Oben"` | Dreieck, „1“ links oben |
 | `btnRechtsOben` | `TButton` | `Button4` | `Caption = "Rechts Oben"` | Dreieck, „1“ rechts oben |
@@ -126,7 +126,7 @@ angesprochen. Unerwartete Ausnahmen fängt `Project1.cpp` ab und zeigt sie mit
 | T03 | Dreieck links unten | Klick „Links Unten“ | letzte Zeile 1 2 3 4 5 6 7 8, erste Zeile nur rechts eine 8 | |
 | T04 | Dreieck rechts oben | Klick „Rechts Oben“ | erste Zeile 8 7 6 5 4 3 2 1, letzte Zeile nur links eine 8 | |
 | T05 | Dreieck links oben | Klick „Links Oben“ | erste Zeile 1 2 3 4 5 6 7 8, letzte Zeile nur rechts eine 8 | |
-| T06 | Alle Felder füllen | Klick „Voll“ | alle Zeilen 8 7 6 5 4 3 2 1 | |
+| T06 | Alle Felder füllen | Klick „Voll“ | in allen 64 Feldern steht eine 1 | |
 | T07 | Alle Felder leeren | Klick „Leer“ | alle Zellen leer | |
 | T08 | Muster wechseln | Klick „Voll“, dann „Links Oben“ | keine Reste des alten Musters | |
 | T09 | Zelle anklicken | Klick auf Spalte 5 / Zeile 3 | unten „Spalte: 5“, „Zeile: 3“ | |

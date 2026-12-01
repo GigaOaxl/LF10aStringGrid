@@ -19,7 +19,7 @@ class TfrmHaupt : public TForm
 __published:	// Von der IDE verwaltete Komponenten
 	TStringGrid *sgrTabelle;	// Tabelle mit fester Kopfzeile/-spalte und 8 x 8 Zellen
 	TImage *imgBild;		// Bild oben rechts (Bild in der IDE über "Picture" laden)
-	TButton *btnVoll;		// Füllt alle Zellen
+	TButton *btnVoll;		// Schreibt in jede Zelle eine 1
 	TButton *btnLeer;		// Leert alle Zellen
 	TButton *btnLinksOben;		// Dreieck mit der "1" links oben
 	TButton *btnRechtsOben;		// Dreieck mit der "1" rechts oben

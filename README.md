@@ -40,7 +40,7 @@ Kurzüberblick – ausführlich im [Benutzerhandbuch](docs/Benutzerhandbuch.md).
 
 | Element | Funktion |
 |---------|----------|
-| **Voll** | Füllt alle Felder (jede Zeile 8 7 6 5 4 3 2 1) |
+| **Voll** | Schreibt in jedes Feld eine 1 |
 | **Leer** | Leert alle Felder |
 | **Links Oben** / **Rechts Oben** / **Links Unten** / **Rechts Unten** | Füllt ein Zahlen-Dreieck; die „1“ steht in der genannten Ecke |
 | Feld anklicken | Zeigt „Spalte: …“ und „Zeile: …“ unter der Tabelle |

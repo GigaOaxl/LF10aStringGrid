@@ -23,7 +23,7 @@ eine Tabelle mit 8 × 8 Feldern, die sich per Knopfdruck mit Zahlenmustern füll
 |-----|---------|--------------|
 | 1 | Tabelle | 8 × 8 Felder, darüber eine graue Kopfzeile, links eine graue Kopfspalte |
 | 2 | Bild oben rechts | nur Dekoration |
-| 3 | **Voll** / **Leer** | füllt alle Felder bzw. leert sie |
+| 3 | **Voll** / **Leer** | schreibt in jedes Feld eine 1 bzw. leert alle Felder |
 | 4 | **Links Oben**, **Rechts Oben**, **Links Unten**, **Rechts Unten** | füllen ein Zahlen-Dreieck |
 | 5 | „Spalte: …“ / „Zeile: …“ | Position des gewählten Feldes |
 | 6 | **Schließen** | beendet das Programm |
@@ -52,7 +52,7 @@ Das vorherige Muster wird dabei vollständig ersetzt.
 
 ### 5.2 Alle Felder füllen oder leeren
 
-- **Voll**: jede Zeile enthält 8 7 6 5 4 3 2 1.
+- **Voll**: in jedem Feld steht eine 1.
 - **Leer**: alle Felder werden geleert.
 
 ### 5.3 Position anzeigen

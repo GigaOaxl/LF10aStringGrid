@@ -20,6 +20,7 @@
 // Die anderen drei Dreiecke entstehen durch Spiegeln: Spalte und/oder Zeile werden
 // umgedreht und dann wie bei "Rechts Unten" berechnet. Die "1" landet dadurch immer
 // in der Ecke, nach der der Button benannt ist.
+// "Voll" schreibt in jede Zelle eine 1, "Leer" lässt alle Zellen leer.
 int zellenWert(TMuster muster, int spalte, int zeile, int groesse)
 {
 	if (muster == muLeer)
@@ -28,7 +29,7 @@ int zellenWert(TMuster muster, int spalte, int zeile, int groesse)
 	}
 	if (muster == muVoll)
 	{
-		return groesse + 1 - spalte;
+		return 1;
 	}
 
 	// Links: waagerecht spiegeln (Spalte 1 <-> Spalte groesse)

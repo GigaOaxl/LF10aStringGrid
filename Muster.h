@@ -13,7 +13,7 @@ const int tabellenGroesse = 8;
 // Die Muster, die über die Buttons gewählt werden
 enum TMuster
 {
-	muVoll,			// alle Zellen gefüllt
+	muVoll,			// in jeder Zelle steht eine 1
 	muLeer,			// alle Zellen leer
 	muLinksOben,		// Dreieck, die "1" steht in der Ecke links oben
 	muRechtsOben,		// Dreieck, die "1" steht in der Ecke rechts oben
