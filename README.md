@@ -11,7 +11,7 @@ Spalte und Zeile des gewählten Feldes. Die genauen Anforderungen stehen im
 [Pflichtenheft](docs/Pflichtenheft.md).
 
 > Stand: alle Funktionen sind umgesetzt, die Berechnung der Muster ist mit `g++` geprüft.
-> Offen: Bild oben rechts in der IDE laden, Test in C++Builder (siehe Testfälle in der
+> Offen: Test in C++Builder (siehe Testfälle in der
 > technischen Dokumentation).
 
 ## Voraussetzungen

@@ -27,8 +27,7 @@ LF10aStringGrid/
 
 Quelltexte (`.cpp`, `.h`) sind wie bei C++Builder üblich als UTF-8 mit BOM und CRLF gespeichert.
 Die `.exe` wird statisch gelinkt (`UsePackages = false`, `DynamicRTL = false`) und läuft daher
-auch auf Rechnern ohne C++Builder. `vclimg.lib` ist eingebunden, damit `TImage` auch PNG- und
-JPEG-Bilder anzeigen kann.
+auch auf Rechnern ohne C++Builder.
 
 | Datei | Zweck |
 |-------|-------|
@@ -85,7 +84,6 @@ vermutete Name aus der Vorführung (Standardname der IDE, siehe Pflichtenheft).
 |------|-----|------|------------------------|-------|
 | `frmHaupt` | `TForm` | `Form1` | `Caption = "StringGrid"`, `Position = poScreenCenter` | Hauptfenster |
 | `sgrTabelle` | `TStringGrid` | `StringGrid1` | `ColCount = 9`, `RowCount = 9`, `FixedCols = 1`, `FixedRows = 1`, `DefaultColWidth = 72` | Tabelle 8 × 8 |
-| `imgBild` | `TImage` | `Image1` | `Stretch = True`, `Proportional = True`, `Picture` = **noch leer** | Bild oben rechts |
 | `btnVoll` | `TButton` | `Button1` | `Caption = "Voll"` | in jede Zelle eine 1 |
 | `btnLeer` | `TButton` | `Button2` | `Caption = "Leer"` | alle Zellen leeren |
 | `btnLinksOben` | `TButton` | `Button3` | `Caption = "Links Oben"` | Dreieck, „1“ links oben |

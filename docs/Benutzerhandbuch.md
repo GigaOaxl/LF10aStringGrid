@@ -22,11 +22,10 @@ eine Tabelle mit 8 × 8 Feldern, die sich per Knopfdruck mit Zahlenmustern füll
 | Nr. | Element | Beschreibung |
 |-----|---------|--------------|
 | 1 | Tabelle | 8 × 8 Felder, darüber eine graue Kopfzeile, links eine graue Kopfspalte |
-| 2 | Bild oben rechts | nur Dekoration |
-| 3 | **Voll** / **Leer** | schreibt in jedes Feld eine 1 bzw. leert alle Felder |
-| 4 | **Links Oben**, **Rechts Oben**, **Links Unten**, **Rechts Unten** | füllen ein Zahlen-Dreieck |
-| 5 | „Spalte: …“ / „Zeile: …“ | Position des gewählten Feldes |
-| 6 | **Schließen** | beendet das Programm |
+| 2 | **Voll** / **Leer** | schreibt in jedes Feld eine 1 bzw. leert alle Felder |
+| 3 | **Links Oben**, **Rechts Oben**, **Links Unten**, **Rechts Unten** | füllen ein Zahlen-Dreieck |
+| 4 | „Spalte: …“ / „Zeile: …“ | Position des gewählten Feldes |
+| 5 | **Schließen** | beendet das Programm |
 
 ## 5. Funktionen
 

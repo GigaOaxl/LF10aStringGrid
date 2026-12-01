@@ -12,14 +12,6 @@ object frmHaupt: TfrmHaupt
   Font.Style = []
   Position = poScreenCenter
   TextHeight = 15
-  object imgBild: TImage
-    Left = 770
-    Top = 8
-    Width = 136
-    Height = 72
-    Proportional = True
-    Stretch = True
-  end
   object lblSpalte: TLabel
     Left = 65
     Top = 492

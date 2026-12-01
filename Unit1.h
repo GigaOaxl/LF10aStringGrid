@@ -10,7 +10,6 @@
 #include <Vcl.StdCtrls.hpp>
 #include <Vcl.Forms.hpp>
 #include <Vcl.Grids.hpp>
-#include <Vcl.ExtCtrls.hpp>
 #include <Vcl.Buttons.hpp>
 #include "Muster.h"
 //---------------------------------------------------------------------------
@@ -18,7 +17,6 @@ class TfrmHaupt : public TForm
 {
 __published:	// Von der IDE verwaltete Komponenten
 	TStringGrid *sgrTabelle;	// Tabelle mit fester Kopfzeile/-spalte und 8 x 8 Zellen
-	TImage *imgBild;		// Bild oben rechts (Bild in der IDE über "Picture" laden)
 	TButton *btnVoll;		// Schreibt in jede Zelle eine 1
 	TButton *btnLeer;		// Leert alle Zellen
 	TButton *btnLinksOben;		// Dreieck mit der "1" links oben

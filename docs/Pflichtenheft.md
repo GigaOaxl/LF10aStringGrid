@@ -14,7 +14,7 @@ es nicht; Grundlage ist ein Foto vom Beamer. Das Foto zeigt das Fenster, nachdem
 
 Die vorgeführte Anwendung soll nachgebaut werden. Geübt wird der Umgang mit der Komponente
 `TStringGrid` (Zellen über `Cells[Spalte][Zeile]` beschreiben, verschachtelte Schleifen,
-Ereignis `OnSelectCell`) sowie mit `TImage` und `TBitBtn`.
+Ereignis `OnSelectCell`) sowie mit `TBitBtn`.
 
 ## 3. Funktionale Anforderungen
 
@@ -30,7 +30,7 @@ die Standardnamen der IDE in der Reihenfolge der Buttons von oben nach unten.
 | F05  | **Voll** schreibt in jede der 64 Zellen eine 1. | `Button1`, `StringGrid1` | Muss | umgesetzt, Test in der IDE offen |
 | F06  | **Leer** leert alle Zellen. | `Button2`, `StringGrid1` | Muss | umgesetzt, Test in der IDE offen |
 | F07  | Unter der Tabelle stehen Spalte und Zeile der gewählten Zelle („Spalte: 1“, „Zeile: 1“). Sie ändern sich beim Anklicken einer Zelle oder mit den Pfeiltasten. | `Label1`, `Label2` | Muss | umgesetzt, Test in der IDE offen |
-| F08  | Oben rechts wird ein Bild angezeigt. **(offen: welches Bild – auf dem Foto eine Grafik mit Rechnern/Servern; vorerst ein beliebiges Bild)** | `Image1` | Kann | Komponente vorhanden, Bild fehlt noch |
+| F08  | ~~Oben rechts wird ein Bild angezeigt.~~ In der Vorführung vorhanden, laut Team nicht nötig. | `Image1` | – | entfällt (Entscheidung vom 01.12.2026) |
 | F09  | Der Button **Schließen** unten rechts beendet das Programm. | `BitBtn1` | Muss | umgesetzt, Test in der IDE offen |
 
 ## 4. Nichtfunktionale Anforderungen
@@ -46,6 +46,7 @@ die Standardnamen der IDE in der Reihenfolge der Buttons von oben nach unten.
 ## 5. Abgrenzung (nicht Bestandteil)
 
 - Die Zellen können nicht von Hand bearbeitet werden.
+- Kein Bild oben rechts (siehe F08).
 - Keine Datenspeicherung, keine Dateien, keine Datenbank.
 - Keine Installation – die `.exe` wird direkt gestartet.
 
